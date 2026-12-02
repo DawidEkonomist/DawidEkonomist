@@ -1,14 +1,83 @@
-<p align="center"><img src="./profile/baner-neon.svg" alt="Dawid Stępniewski: Python, Web, Data & Markets, autor symfonis.pl" width="100%"></p>
+<p align="center"><img src="./profile/baner-terminal.svg" alt="Dawid Stępniewski: strony z AI, automatyzacje i dane. Terminal buduje stronę hotelu." width="100%"></p>
 
-Buduję strony internetowe, narzędzia do analizy rynku i automatyzacje z AI. Uczę się Pythona (PCAP) i finansów (CFA Investment Foundations).
+Buduję strony z efektem, automatyzacje z AI i narzędzia do analizy rynku. Uczę się Pythona (PCAP) i finansów (CFA Investment Foundations). Jestem autorem strony **[symfonis.pl](https://symfonis.pl)**.
 
-Jestem autorem strony **[symfonis.pl](https://symfonis.pl)**: projekt i czat, który sam liczy wycenę.
+### Teraz pracuję nad
 
-### Wykształcenie
+- **FX Desk:** rejestrator księgi zleceń i pomiar opóźnienia danych z giełdy (mediana i 99. percentyl), ponad 1000 testów automatycznych.
+- **symfonis.pl:** czat z 58 tematami, który rozumie literówki, teraz wygodniejszy na telefonie.
+
+### Projekty i kod od środka
+
+Przy trzech projektach pokazuję kawałek kodu, który za nimi stoi. Kod pisze się na żywo, na dole wynik testów. Całe pliki są w repo [symfonis-fragmenty](https://github.com/DawidEkonomist/symfonis-fragmenty).
+
+<table>
+<tr>
+<td width="42%" valign="top">
+<img src="./profile/hotel.gif" alt="Strona hotelu: film z AI odtwarza się przy przewijaniu" width="100%">
+<br><b>Hotel, który ogląda się jak film</b><br>
+181 klatek filmu z AI rysowanych na canvas. Film działa od pierwszej sekundy i tak samo płynnie na ekranie 60 i 120 Hz.<br>
+<code>canvas</code> <code>film AI</code> <code>scroll</code><br>
+<a href="https://symfonis.pl/realizacje/hotel/">Demo</a> · <a href="https://github.com/DawidEkonomist/symfonis-fragmenty/blob/main/film-scroll/film.js">Cały plik</a>
+</td>
+<td width="58%" valign="top"><img src="./profile/kod-film.svg" alt="Kod: kolejność wczytywania klatek i płynne doganianie przewinięcia" width="100%"></td>
+</tr>
+<tr>
+<td width="42%" valign="top">
+<img src="./profile/czat.jpg" alt="Czat z wyceną na symfonis.pl" width="100%">
+<br><b>Czat, który rozumie literówki</b><br>
+„Ile kosztóje strona” i „fakutra” trafiają do dobrego tematu. Wszystko liczy przeglądarka, bez wysyłania pytań na serwer. 58 tematów i wycena strony w kilka minut.<br>
+<code>JavaScript</code> <code>NLP</code><br>
+<a href="https://symfonis.pl">Wypróbuj</a> · <a href="https://github.com/DawidEkonomist/symfonis-fragmenty/blob/main/literowki/dopasuj.js">Cały plik</a>
+</td>
+<td width="58%" valign="top"><img src="./profile/kod-literowki.svg" alt="Kod: dopasowanie słów z tolerancją jednej literówki" width="100%"></td>
+</tr>
+<tr>
+<td width="42%" valign="top">
+<img src="./profile/fxdesk.jpg" alt="FX Desk: terminal do analizy rynku" width="100%">
+<br><b>FX Desk: terminal do analizy rynku</b><br>
+Dane z giełdy na żywo, order flow i wolumen na poziomach ceny. Mierzę też, ile milisekund dane idą z giełdy do mnie: mediana i 99. percentyl.<br>
+<code>JavaScript</code> <code>Python</code> <code>WebSocket</code><br>
+<a href="https://github.com/DawidEkonomist/symfonis-fragmenty/blob/main/opoznienie/opoznienie.js">Cały plik</a><br>
+<sub>Narzędzie do nauki, bez sygnałów kupna i sprzedaży.</sub>
+</td>
+<td width="58%" valign="top"><img src="./profile/kod-opoznienie.svg" alt="Kod: percentyl i okno próbek z 60 sekund" width="100%"></td>
+</tr>
+</table>
+
+### Więcej stron pokazowych
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<img src="./profile/kwiaciarnia.gif" alt="Strona kwiaciarni: bukiet w 3D" width="100%">
+<br><b>Bukiet, który obrócisz palcem</b><br>
+Papier, wstążka, rozmiar i cena od razu.<br>
+<a href="https://symfonis.pl/realizacje/kwiaciarnia/">Demo</a>
+</td>
+<td width="33%" valign="top">
+<img src="./profile/puszka.gif" alt="Puszka 3D obracana przewijaniem" width="100%">
+<br><b>Produkt w 3D</b><br>
+Puszka obraca się przy przewijaniu.<br>
+<code>three.js</code> · <a href="https://symfonis.pl/realizacje/napoje/">Demo</a>
+</td>
+<td width="33%" valign="top">
+<img src="./profile/salon.jpg" alt="Strona salonu samochodów premium Halden" width="100%">
+<br><b>Salon aut z pokazem 360°</b><br>
+12 aut, każde obracasz myszką.<br>
+<code>Blender</code> · <a href="https://symfonis.pl/realizacje/salon/">Demo</a>
+</td>
+</tr>
+</table>
+
+### Analiza danych
+
+- [Analiza inflacji w Polsce 2015–2025](https://github.com/DawidEkonomist/analiza-inflacji-polska): inflacja a średnie wynagrodzenia.
+- [Dashboard portfela inwestycyjnego](https://github.com/DawidEkonomist/investment-portfolio-dashboard): Excel i Python.
+
+### Wykształcenie i kursy
 
 **Technikum informatyczne**
-
-### Kursy i certyfikaty
 
 | Kurs | Gdzie | Stan |
 |---|---|---|
@@ -17,61 +86,10 @@ Jestem autorem strony **[symfonis.pl](https://symfonis.pl)**: projekt i czat, kt
 | Asystent księgowości | kik.pl | ukończony ✅ |
 | AI, Excel, bazy danych | techniczni.pro | ukończone ✅ |
 
-### Teraz pracuję nad
-
-- **FX Desk:** 15 nowych rynków (złoto, waluty egzotyczne, krypto), ponad 1000 testów automatycznych.
-- **symfonis.pl:** czat z 58 tematami, który rozumie literówki.
-
-### Projekty
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<img src="./profile/fxdesk.jpg" alt="FX Desk: terminal do analizy rynku" width="390">
-<br><b>FX Desk: terminal do analizy rynku</b><br>
-Dane z giełdy na żywo, order flow, wolumen na poziomach ceny i statystyki w stylu Bloomberga. JavaScript i Python.<br>
-<sub>Narzędzie do nauki, bez sygnałów kupna i sprzedaży.</sub>
-</td>
-<td width="50%" valign="top">
-<img src="./profile/agent.jpg" alt="Czat z wyceną na symfonis.pl" width="390">
-<br><b>Czat z wyceną</b><br>
-Odpowiada na pytania klientów, liczy wycenę. Działa na symfonis.pl.<br>
-<a href="https://symfonis.pl">Wypróbuj</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="./profile/hotel.gif" alt="Strona hotelu z filmem AI na przewijanie" width="390">
-<br><b>Strona hotelu z filmem AI</b><br>
-Film z AI odtwarza się przy przewijaniu: od przylotu do kolacji na plaży.<br>
-<a href="https://symfonis.pl/realizacje/hotel/">Demo</a>
-</td>
-<td width="50%" valign="top">
-<img src="./profile/puszka.gif" alt="Puszka 3D obracana przewijaniem" width="390">
-<br><b>Produkt w 3D (three.js)</b><br>
-Puszka obraca się przy przewijaniu i zmienia smak, z koszykiem.<br>
-<a href="https://symfonis.pl/realizacje/napoje/">Demo</a>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<img src="./profile/salon.jpg" alt="Strona salonu samochodów premium Halden" width="390">
-<br><b>Salon samochodów premium</b><br>
-12 aut z ceną, ratą i VIN-em, pokaz 360°: każde auto obracasz myszką.<br>
-<a href="https://symfonis.pl/realizacje/salon/">Demo</a>
-</td>
-</tr>
-</table>
-
-**Analiza danych**
-
-- [Analiza inflacji w Polsce 2015–2025](https://github.com/DawidEkonomist/analiza-inflacji-polska): inflacja a średnie wynagrodzenia.
-- [Dashboard portfela inwestycyjnego](https://github.com/DawidEkonomist/investment-portfolio-dashboard): Excel i Python.
-
 ### Narzędzia
 
 <p><img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" height="48"> <img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" height="48"> <img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML" height="48"> <img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS" height="48"> <img src="https://skillicons.dev/icons?i=threejs&theme=dark" alt="three.js" height="48"> <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" height="48"> <img src="https://skillicons.dev/icons?i=php&theme=dark" alt="PHP" height="48"></p>
 
 Do tego Excel, AI do zdjęć i filmów oraz Claude do automatyzacji.
 
-<sub>Kod większości projektów jest prywatny. Pokazuję dema i najważniejsze fragmenty.</sub>
+<sub>Całe projekty są prywatne. Wybrane fragmenty z testami są w <a href="https://github.com/DawidEkonomist/symfonis-fragmenty">symfonis-fragmenty</a>.</sub>
