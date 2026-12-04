@@ -72,6 +72,18 @@ Puszka obraca się przy przewijaniu.<br>
 
 ### Analiza danych
 
+<table>
+<tr>
+<td width="55%" valign="top"><a href="https://github.com/DawidEkonomist/ziarenko-power-bi"><img src="./profile/ziarenko.jpg" alt="Raport Power BI dla sieci piekarni Ziarenko: przychód, wynik, gotówka" width="100%"></a></td>
+<td width="45%" valign="top">
+<b>Raport Power BI dla sieci piekarni</b><br>
+Projekt portfolio na fikcyjnej firmie: 8 punktów, 24 miesiące danych. Pięć stron dla właściciela: wynik, ranking punktów, koszty a plan, kto nie płaci za faktury, gotówka na 14 dni do przodu, VAT i podatek dochodowy. Liczby z Power BI sprawdzam testem z wynikami SQL, co do grosza.<br>
+<code>Power BI</code> <code>DAX</code> <code>SQL</code> <code>Python</code><br>
+<a href="https://github.com/DawidEkonomist/ziarenko-power-bi">Repo, plik .pbix i PDF</a>
+</td>
+</tr>
+</table>
+
 - [Analiza inflacji w Polsce 2015–2025](https://github.com/DawidEkonomist/analiza-inflacji-polska): inflacja a średnie wynagrodzenia.
 - [Dashboard portfela inwestycyjnego](https://github.com/DawidEkonomist/investment-portfolio-dashboard): Excel i Python.
 
@@ -90,6 +102,6 @@ Puszka obraca się przy przewijaniu.<br>
 
 <p><img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" height="48"> <img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" height="48"> <img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML" height="48"> <img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS" height="48"> <img src="https://skillicons.dev/icons?i=threejs&theme=dark" alt="three.js" height="48"> <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" height="48"> <img src="https://skillicons.dev/icons?i=php&theme=dark" alt="PHP" height="48"></p>
 
-Do tego Excel, AI do zdjęć i filmów oraz Claude do automatyzacji.
+Do tego Power BI (DAX), SQL, Excel, AI do zdjęć i filmów oraz Claude do automatyzacji.
 
-<sub>Całe projekty są prywatne. Wybrane fragmenty z testami są w <a href="https://github.com/DawidEkonomist/symfonis-fragmenty">symfonis-fragmenty</a>.</sub>
+<sub>Większość projektów jest prywatna (raport Ziarenko jest publiczny w całości). Wybrane fragmenty z testami są w <a href="https://github.com/DawidEkonomist/symfonis-fragmenty">symfonis-fragmenty</a>.</sub>
