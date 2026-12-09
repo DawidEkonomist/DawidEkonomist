@@ -2,7 +2,7 @@
 
 Buduję strony z efektem, automatyzacje z AI i narzędzia do analizy rynku. Uczę się Pythona (PCAP) i finansów (CFA Investment Foundations). Jestem autorem strony **[symfonis.pl](https://symfonis.pl)**.
 
-**[CV online](https://dawidekonomist.github.io/cv/)**: wszystkie projekty na jednej stronie, z linkami. Można je zapisać jako PDF.
+**[CV online](https://dawidekonomist.github.io/cv/)**: najważniejsze projekty na jednej stronie, z linkami. Można je zapisać jako PDF.
 
 ### Teraz pracuję nad
 
