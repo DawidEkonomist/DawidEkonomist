@@ -84,6 +84,20 @@ Puszka obraca się przy przewijaniu.<br>
 </tr>
 </table>
 
+### Logo i identyfikacja
+
+<table>
+<tr>
+<td width="55%" valign="top"><a href="https://dawidekonomist.github.io/logo-identyfikacja/"><img src="./profile/logo.jpg" alt="Logo sześciu marek w użyciu: szyld hotelu, salon aut, torba kwiaciarni, puszki, kask, wizytówki" width="100%"></a></td>
+<td width="45%" valign="top">
+<b>Logo dla 6 marek</b><br>
+Hotel, salon aut, kwiaciarnia, napoje, hale stalowe i architekt. Każda marka ma znak, logotyp, kolory, wersję 3D i zdjęcie logo w użyciu. Logo w wektorze (SVG). Marki są fikcyjne.<br>
+<code>SVG</code> <code>3D</code> <code>Recraft</code> <code>GPT Image</code><br>
+<a href="https://dawidekonomist.github.io/logo-identyfikacja/">Galeria</a> · <a href="https://github.com/DawidEkonomist/logo-identyfikacja">Repo</a>
+</td>
+</tr>
+</table>
+
 ### Analiza danych
 
 <table>
