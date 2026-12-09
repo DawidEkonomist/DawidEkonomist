@@ -2,6 +2,8 @@
 
 Buduję strony z efektem, automatyzacje z AI i narzędzia do analizy rynku. Uczę się Pythona (PCAP) i finansów (CFA Investment Foundations). Jestem autorem strony **[symfonis.pl](https://symfonis.pl)**.
 
+**[CV online](https://dawidekonomist.github.io/cv/)**: wszystkie projekty na jednej stronie, z linkami. Można je zapisać jako PDF.
+
 ### Teraz pracuję nad
 
 - **FX Desk:** rejestrator księgi zleceń i pomiar opóźnienia danych z giełdy (mediana i 99. percentyl), ponad 1000 testów automatycznych.
