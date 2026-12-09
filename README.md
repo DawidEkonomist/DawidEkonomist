@@ -49,6 +49,18 @@ Dane z giełdy na żywo, order flow i wolumen na poziomach ceny. Mierzę też, i
 
 <table>
 <tr>
+<td width="55%" valign="top"><a href="https://symfonis.pl/realizacje/przemysl/"><img src="./profile/przemysl.gif" alt="Strona firmy przemysłowej: hala stalowa powstaje przy przewijaniu" width="100%"></a></td>
+<td width="45%" valign="top">
+<b>Strona firmy przemysłowej</b><br>
+Hala stalowa powstaje przy przewijaniu, od fundamentów do obudowy. Do tego to, czego szuka duża firma: wersja PL i EN, dostępność, zgody na ciasteczka, panel z kontem demo i formularz wyceny w 3 krokach. Firma jest fikcyjna.<br>
+<code>canvas</code> <code>GSAP</code> <code>PL / EN</code><br>
+<a href="https://symfonis.pl/realizacje/przemysl/">Demo</a> · <a href="https://github.com/DawidEkonomist/strona-przemyslowa-b2b">Repo</a>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
 <td width="33%" valign="top">
 <img src="./profile/kwiaciarnia.gif" alt="Strona kwiaciarni: bukiet w 3D" width="100%">
 <br><b>Bukiet, który obrócisz palcem</b><br>
@@ -104,4 +116,4 @@ Projekt portfolio na fikcyjnej firmie: 8 punktów, 24 miesiące danych. Pięć s
 
 Do tego Power BI (DAX), SQL, Excel, AI do zdjęć i filmów oraz Claude do automatyzacji.
 
-<sub>Większość projektów jest prywatna (raport Ziarenko jest publiczny w całości). Wybrane fragmenty z testami są w <a href="https://github.com/DawidEkonomist/symfonis-fragmenty">symfonis-fragmenty</a>.</sub>
+<sub>Większość projektów jest prywatna (raport Ziarenko i strona przemysłowa są publiczne w całości). Wybrane fragmenty z testami są w <a href="https://github.com/DawidEkonomist/symfonis-fragmenty">symfonis-fragmenty</a>.</sub>
