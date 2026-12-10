@@ -1,5 +1,8 @@
 <p align="center"><img src="./profile/baner-terminal.svg" alt="Dawid Stępniewski: strony z AI, automatyzacje i dane. Terminal buduje stronę hotelu." width="100%"></p>
 
+> **Wszystkie moje realizacje znajdziesz na [symfonis.pl](https://symfonis.pl)**, mojej stronie jako freelancera. Każdy projekt działa na żywo, można go kliknąć i sprawdzić.<br>
+> **All my projects are on [symfonis.pl/en](https://symfonis.pl/en/)**, my freelancer page. Every project runs live, so you can click through and test it.
+
 Buduję strony z efektem, automatyzacje z AI i narzędzia do analizy rynku. Uczę się Pythona (PCAP) i finansów (CFA Investment Foundations). Jestem autorem strony **[symfonis.pl](https://symfonis.pl)**.
 
 **[CV online](https://dawidekonomist.github.io/cv/)**: najważniejsze projekty na jednej stronie, z linkami. Można je zapisać jako PDF.
@@ -7,7 +10,7 @@ Buduję strony z efektem, automatyzacje z AI i narzędzia do analizy rynku. Ucz�
 ### Teraz pracuję nad
 
 - **FX Desk:** rejestrator księgi zleceń i pomiar opóźnienia danych z giełdy (mediana i 99. percentyl), ponad 1000 testów automatycznych.
-- **symfonis.pl:** czat z 58 tematami, który rozumie literówki, teraz wygodniejszy na telefonie.
+- **symfonis.pl:** moja strona jako freelancera, po polsku i angielsku, z Asystentem Dawida, który odpowiada o moich projektach i e-bookach.
 
 ### Projekty i kod od środka
 
@@ -26,9 +29,9 @@ Przy trzech projektach pokazuję kawałek kodu, który za nimi stoi. Kod pisze s
 </tr>
 <tr>
 <td width="42%" valign="top">
-<img src="./profile/czat.jpg" alt="Czat z wyceną na symfonis.pl" width="100%">
+<img src="./profile/czat.jpg" alt="Asystent Dawida na symfonis.pl" width="100%">
 <br><b>Czat, który rozumie literówki</b><br>
-„Ile kosztóje strona” i „fakutra” trafiają do dobrego tematu. Wszystko liczy przeglądarka, bez wysyłania pytań na serwer. 58 tematów i wycena strony w kilka minut.<br>
+Asystent Dawida na symfonis.pl. „Jakie masz projkety” i „ile kosztóje strona” trafiają do dobrego tematu. Wszystko liczy przeglądarka, bez wysyłania pytań na serwer. 34 tematy, po polsku i angielsku.<br>
 <code>JavaScript</code> <code>NLP</code><br>
 <a href="https://symfonis.pl">Wypróbuj</a> · <a href="https://github.com/DawidEkonomist/symfonis-fragmenty/blob/main/literowki/dopasuj.js">Cały plik</a>
 </td>
